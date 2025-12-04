@@ -1,0 +1,14 @@
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\obj\Debug\net8.0\AULA 04-12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\obj\Debug\net8.0\AULA 04-12.AssemblyInfoInputs.cache
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\obj\Debug\net8.0\AULA 04-12.AssemblyInfo.cs
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\obj\Debug\net8.0\AULA 04-12.csproj.CoreCompileInputs.cache
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\bin\Debug\net8.0\AULA 04-12.exe
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\bin\Debug\net8.0\AULA 04-12.deps.json
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\bin\Debug\net8.0\AULA 04-12.runtimeconfig.json
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\bin\Debug\net8.0\AULA 04-12.dll
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\bin\Debug\net8.0\AULA 04-12.pdb
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\obj\Debug\net8.0\AULA 04-12.dll
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\obj\Debug\net8.0\refint\AULA 04-12.dll
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\obj\Debug\net8.0\AULA 04-12.pdb
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\obj\Debug\net8.0\AULA 04-12.genruntimeconfig.cache
+C:\Users\TEMP.IST.008\Documents\AULA 04-12\obj\Debug\net8.0\ref\AULA 04-12.dll
